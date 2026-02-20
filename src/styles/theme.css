@@ -1,0 +1,38 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+
+  /* 🔥 DARK BACKGROUND THEME */
+  --background: #0f172a;        /* dark navy background */
+  --foreground: #ffffff;        /* white text */
+
+  --card: #111827;              /* card dark */
+  --card-foreground: #ffffff;
+
+  --popover: #111827;
+  --popover-foreground: #ffffff;
+
+  --primary: #6366f1;           /* purple primary */
+  --primary-foreground: #ffffff;
+
+  --secondary: #1f2937;
+  --secondary-foreground: #ffffff;
+
+  --muted: #1f2937;
+  --muted-foreground: #9ca3af;
+
+  --accent: #6366f1;
+  --accent-foreground: #ffffff;
+
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+
+  --border: rgba(255,255,255,0.1);
+  --input: transparent;
+  --input-background: #1f2937;
+  --switch-background: #374151;
+
+  --ring: #6366f1;
+  --radius: 0.625rem;
+}
